@@ -14,6 +14,8 @@ To test proper installation, run
 
 This should generate a default dataset in the `/data` directory.
 
+Note, that the models and their evaluation data is included within this repository. Therefore, it is only necessary to run visualizations in order recreate paper results. However, the options for generating data, training models, and evaluating models are also included here.
+
 ### Data Generation
 
 See `data_generator.py` for argument options. For example, here is I generated my datasets:
